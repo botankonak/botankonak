@@ -2,6 +2,7 @@
   <title id="t">Botan. Web fundamentals: HTML / CSS, JavaScript, TypeScript, Tailwind CSS. Frameworks and tools: React, Next.js, React Router, Vite, Git. Mobile: Flutter, Dart, React Native, Expo. Testing and quality: Vitest, Testing Library, Playwright, MSW, ESLint.</title>
   <style>
     .name   { font: 700 80px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #e6edf3; letter-spacing: -2px; }
+    @media (prefers-color-scheme: light) { .name { fill: #1f2328; } .clk { stroke: #8c959f; } }
     .stage  { font: 700 13px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #e6edf3; letter-spacing: 1px; }
     .tiny   { font: 500 10px ui-monospace, "SFMono-Regular", Consolas, monospace; fill: #8b949e; letter-spacing: 1px; }
     .btitle { font: 700 11px ui-monospace, "SFMono-Regular", Consolas, monospace; letter-spacing: 1.5px; }
@@ -36,7 +37,6 @@
     <path id="io4701" d="M490.0 574 V601 H570 V630"/>
     <path id="io4702" d="M510.0 574 V592 H590 V630"/>
   </defs>
-  <rect x="30" y="26" width="840" height="706" fill="#0d1117"/>
   <text class="name" x="40" y="98" text-anchor="start">Botan</text>
   <rect x="282" y="44" width="6" height="64" fill="#38bdf8"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1.1s" repeatCount="indefinite"/></rect>
   <rect x="520" y="58" width="60" height="36" rx="4" fill="#121820" stroke="#2a313b"/>
@@ -58,7 +58,7 @@
   <rect y="58" width="60" height="36" rx="4" fill="#fbbf24" fill-opacity=".16" stroke="#fbbf24" stroke-opacity=".8"><animate attributeName="x" values="520;588;656;724;792;520" calcMode="discrete" dur="3s" begin="-1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;1;1;0" calcMode="discrete" dur="3s" begin="-1.2s" repeatCount="indefinite"/></rect>
   <rect y="58" width="60" height="36" rx="4" fill="#34d399" fill-opacity=".16" stroke="#34d399" stroke-opacity=".8"><animate attributeName="x" values="520;588;656;724;792;520" calcMode="discrete" dur="3s" begin="-1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;1;1;1;0" calcMode="discrete" dur="3s" begin="-1.8s" repeatCount="indefinite"/></rect>
   <text class="tiny" x="520" y="112" text-anchor="start">CLK</text>
-  <g transform="translate(550 104)"><path d="M0 6 H17 V0 H34 V6 H51 V0 H68 V6 H85 V0 H102 V6 H119 V0 H136 V6 H153 V0 H170 V6 H187 V0 H204 V6 H221 V0 H238 V6 H255 V0 H272 V6 H289 V0 H306 V6 H323 V0" fill="none" stroke="#3a424d" stroke-width="1.5"/></g>
+  <g transform="translate(550 104)"><path class="clk" d="M0 6 H17 V0 H34 V6 H51 V0 H68 V6 H85 V0 H102 V6 H119 V0 H136 V6 H153 V0 H170 V6 H187 V0 H204 V6 H221 V0 H238 V6 H255 V0 H272 V6 H289 V0 H306 V6 H323 V0" fill="none" stroke="#3a424d" stroke-width="1.5"/></g>
   <rect x="40" y="140" width="820" height="580" rx="6" fill="#10141a" stroke="#2a313b" stroke-width="2"/>
   <rect x="45" y="145" width="810" height="570" rx="4" fill="none" stroke="#2a313b" stroke-opacity=".7"/>
   <rect x="40" y="140" width="820" height="580" rx="6" fill="url(#cells)"/>
@@ -134,9 +134,9 @@
   <rect x="50" y="648" width="6" height="9" fill="#3a424d"/><rect x="844" y="648" width="6" height="9" fill="#3a424d"/>
   <rect x="50" y="668" width="6" height="9" fill="#3a424d"/><rect x="844" y="668" width="6" height="9" fill="#3a424d"/>
   <rect x="50" y="688" width="6" height="9" fill="#3a424d"/><rect x="844" y="688" width="6" height="9" fill="#3a424d"/>
-  <pattern id="tx9172" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#2dd4bf" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#2dd4bf" fill-opacity=".07"/></pattern>
+  <pattern id="tx1913" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#2dd4bf" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#2dd4bf" fill-opacity=".07"/></pattern>
   <rect x="66" y="176" width="240" height="174" rx="4" fill="#2dd4bf" fill-opacity=".05" stroke="#2dd4bf" stroke-opacity=".45" stroke-width="1.5"/>
-  <rect x="66" y="176" width="240" height="174" rx="4" fill="url(#tx9172)"/>
+  <rect x="66" y="176" width="240" height="174" rx="4" fill="url(#tx1913)"/>
   <rect x="66" y="176" width="4" height="174" rx="2" fill="#2dd4bf" fill-opacity=".8"/>
   <rect x="67" y="177" width="238" height="78" rx="3" fill="url(#gloss)"/>
   <text class="btitle" x="84" y="200" text-anchor="start" fill="#2dd4bf">WEB FUNDAMENTALS</text>
@@ -149,9 +149,9 @@
   <text class="sk" x="114" y="297" text-anchor="start">TypeScript</text>
   <path transform="translate(84 312) scale(.8)" d="M12.001,4.8c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 C13.666,10.618,15.027,12,18.001,12c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C16.337,6.182,14.976,4.8,12.001,4.8z M6.001,12c-3.2,0-5.2,1.6-6,4.8c1.2-1.6,2.6-2.2,4.2-1.8c0.913,0.228,1.565,0.89,2.288,1.624 c1.177,1.194,2.538,2.576,5.512,2.576c3.2,0,5.2-1.6,6-4.8c-1.2,1.6-2.6,2.2-4.2,1.8c-0.913-0.228-1.565-0.89-2.288-1.624 C10.337,13.382,8.976,12,6.001,12z" fill="#06B6D4"/>
   <text class="sk" x="114" y="327" text-anchor="start">Tailwind CSS</text>
-  <pattern id="tx8957" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#a78bfa" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#a78bfa" fill-opacity=".07"/></pattern>
+  <pattern id="tx3168" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#a78bfa" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#a78bfa" fill-opacity=".07"/></pattern>
   <rect x="66" y="372" width="240" height="204" rx="4" fill="#a78bfa" fill-opacity=".05" stroke="#a78bfa" stroke-opacity=".45" stroke-width="1.5"/>
-  <rect x="66" y="372" width="240" height="204" rx="4" fill="url(#tx8957)"/>
+  <rect x="66" y="372" width="240" height="204" rx="4" fill="url(#tx3168)"/>
   <rect x="66" y="372" width="4" height="204" rx="2" fill="#a78bfa" fill-opacity=".8"/>
   <rect x="67" y="373" width="238" height="92" rx="3" fill="url(#gloss)"/>
   <text class="btitle" x="84" y="396" text-anchor="start" fill="#a78bfa">FRAMEWORKS &amp; TOOLS</text>
@@ -166,9 +166,9 @@
   <text class="sk" x="114" y="523" text-anchor="start">Vite</text>
   <path transform="translate(84 538) scale(.8)" d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#f68a82"/>
   <text class="sk" x="114" y="553" text-anchor="start">Git</text>
-  <pattern id="tx1429" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#fbbf24" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#fbbf24" fill-opacity=".07"/></pattern>
+  <pattern id="tx3053" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#fbbf24" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#fbbf24" fill-opacity=".07"/></pattern>
   <rect x="594" y="176" width="240" height="174" rx="4" fill="#fbbf24" fill-opacity=".05" stroke="#fbbf24" stroke-opacity=".45" stroke-width="1.5"/>
-  <rect x="594" y="176" width="240" height="174" rx="4" fill="url(#tx1429)"/>
+  <rect x="594" y="176" width="240" height="174" rx="4" fill="url(#tx3053)"/>
   <rect x="594" y="176" width="4" height="174" rx="2" fill="#fbbf24" fill-opacity=".8"/>
   <rect x="595" y="177" width="238" height="78" rx="3" fill="url(#gloss)"/>
   <text class="btitle" x="612" y="200" text-anchor="start" fill="#fbbf24">MOBILE</text>
@@ -181,9 +181,9 @@
   <text class="sk" x="642" y="297" text-anchor="start">React Native</text>
   <path transform="translate(612 312) scale(.8)" d="M0 20.084c.043.53.23 1.063.718 1.778.58.849 1.576 1.315 2.303.567.49-.505 5.794-9.776 8.35-13.29a.761.761 0 011.248 0c2.556 3.514 7.86 12.785 8.35 13.29.727.748 1.723.282 2.303-.567.57-.835.728-1.42.728-2.046 0-.426-8.26-15.798-9.092-17.078-.8-1.23-1.044-1.498-2.397-1.542h-1.032c-1.353.044-1.597.311-2.398 1.542C8.267 3.991.33 18.758 0 19.77Z" fill="#e6edf3"/>
   <text class="sk" x="642" y="327" text-anchor="start">Expo</text>
-  <pattern id="tx4283" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#34d399" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#34d399" fill-opacity=".07"/></pattern>
+  <pattern id="tx8007" width="12" height="8" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="4" height="2" fill="#34d399" fill-opacity=".10"/><rect x="7" y="5" width="4" height="2" fill="#34d399" fill-opacity=".07"/></pattern>
   <rect x="594" y="372" width="240" height="204" rx="4" fill="#34d399" fill-opacity=".05" stroke="#34d399" stroke-opacity=".45" stroke-width="1.5"/>
-  <rect x="594" y="372" width="240" height="204" rx="4" fill="url(#tx4283)"/>
+  <rect x="594" y="372" width="240" height="204" rx="4" fill="url(#tx8007)"/>
   <rect x="594" y="372" width="4" height="204" rx="2" fill="#34d399" fill-opacity=".8"/>
   <rect x="595" y="373" width="238" height="92" rx="3" fill="url(#gloss)"/>
   <text class="btitle" x="612" y="396" text-anchor="start" fill="#34d399">TESTING &amp; QUALITY</text>
